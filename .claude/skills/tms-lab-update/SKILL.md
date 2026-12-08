@@ -9,6 +9,11 @@ Questa skill raccoglie quello che abbiamo imparato rivedendo Lab1, compresi i fe
 
 Chi tiene il corso è Stefano Molari (UniMiB). Le slide sono su Canva: chiedi il link del lab e leggile con lo strumento Canva `read-design`.
 
+**Slide di teoria del prof. Viviani = linea guida degli esercizi.** Per Lab3 sono *MV06 TMS – Topic Modeling 2026-27* (79 pagine) e *MV07 TMS – Text summarization 2026-27* (85 pagine). Il docente le carica come PDF: non sono nel repo e non vanno messe nel repo. Estraile con `pdftotext -layout` in una cartella dello scratchpad. Se il PDF non c'è più (per esempio dopo un cambio di container), **chiedi al docente di ricaricarlo**: non cercarlo in Gmail, perché il prof le pubblica online. Regole:
+- Ogni metodo, misura o formula dell'esercizio deve venire dalle slide. Prima di scrivere "le slide dicono…", **cerca nel testo e cita la pagina**. Non scrivere mai "non ricordo": controlla.
+- Se una scelta non è nelle slide (per esempio Jaccard per la stabilità: le slide dicono solo *"Check topic matching, not just raw numeric IDs, across runs"*, p. 77), dillo al docente e proponi la versione più semplice e più vicina alle slide.
+- Se le slide danno del codice (per esempio la *topic diversity* a p. 73 di MV06), usa lo stesso codice e gli stessi nomi.
+
 ## 0. Regole di comunicazione con il docente
 
 - Scrivi in **italiano**, in modo semplice. Per ogni punto segui lo schema: **problema → causa → esempio con i dati veri → domanda**. **Mostra il dato, non riassumerlo.**
